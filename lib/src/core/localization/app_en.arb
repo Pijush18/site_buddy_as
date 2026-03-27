@@ -1,0 +1,519 @@
+{
+  "@@locale": "en",
+  "appTitle": "SiteBuddy",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home navigation label"
+  },
+  "rccDesign": "RCC Design",
+  "@rccDesign": {
+    "description": "RCC Design navigation label"
+  },
+  "steelDesign": "Steel Design",
+  "@steelDesign": {
+    "description": "Steel Design navigation label"
+  },
+  "siteSurvey": "Survey",
+  "@siteSurvey": {
+    "description": "Site Survey navigation label"
+  },
+  "management": "Management",
+  "@management": {
+    "description": "Management navigation label"
+  },
+  "analytics": "Analytics",
+  "@analytics": {
+    "description": "Analytics navigation label"
+  },
+  "dashboard": "Dashboard",
+  "@dashboard": {
+    "description": "Dashboard page title"
+  },
+  "smartAssistant": "Smart Assistant",
+  "@smartAssistant": {
+    "description": "Smart Assistant title"
+  },
+  "recentProjects": "Recent Projects",
+  "@recentProjects": {
+    "description": "Recent projects section title"
+  },
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section title"
+  },
+  "calculations": "Calculations",
+  "@calculations": {
+    "description": "Calculations section title"
+  },
+  "calculate": "Calculate",
+  "@calculate": {
+    "description": "Calculate button label"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button label"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button label"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button label"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button label"
+  },
+  "share": "Share",
+  "@share": {
+    "description": "Share button label"
+  },
+  "export": "Export",
+  "@export": {
+    "description": "Export button label"
+  },
+  "import": "Import",
+  "@import": {
+    "description": "Import button label"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings page title"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile page title"
+  },
+  "search": "Search",
+  "@search": {
+    "description": "Search placeholder"
+  },
+  "searchHint": "Search projects, calculations...",
+  "@searchHint": {
+    "description": "Search field hint text"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading indicator text"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Error title"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button label"
+  },
+  "noResults": "No results found",
+  "@noResults": {
+    "description": "No results message"
+  },
+  "confirmDelete": "Are you sure you want to delete this item?",
+  "@confirmDelete": {
+    "description": "Delete confirmation message"
+  },
+  "yes": "Yes",
+  "@yes": {
+    "description": "Yes button label"
+  },
+  "no": "No",
+  "@no": {
+    "description": "No button label"
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button label"
+  },
+  "submit": "Submit",
+  "@submit": {
+    "description": "Submit button label"
+  },
+  "next": "Next",
+  "@next": {
+    "description": "Next button label"
+  },
+  "previous": "Previous",
+  "@previous": {
+    "description": "Previous button label"
+  },
+  "done": "Done",
+  "@done": {
+    "description": "Done button label"
+  },
+  "continueText": "Continue",
+  "@continueText": {
+    "description": "Continue button label"
+  },
+  "skip": "Skip",
+  "@skip": {
+    "description": "Skip button label"
+  },
+  "finish": "Finish",
+  "@finish": {
+    "description": "Finish button label"
+  },
+  "back": "Back",
+  "@back": {
+    "description": "Back button label"
+  },
+  "close": "Close",
+  "@close": {
+    "description": "Close button label"
+  },
+  "clear": "Clear",
+  "@clear": {
+    "description": "Clear button label"
+  },
+  "reset": "Reset",
+  "@reset": {
+    "description": "Reset button label"
+  },
+  "selectFile": "Select File",
+  "@selectFile": {
+    "description": "Select file button label"
+  },
+  "takePhoto": "Take Photo",
+  "@takePhoto": {
+    "description": "Take photo button label"
+  },
+  "chooseFromGallery": "Choose from Gallery",
+  "@chooseFromGallery": {
+    "description": "Choose from gallery button label"
+  },
+  "projectName": "Project Name",
+  "@projectName": {
+    "description": "Project name field label"
+  },
+  "description": "Description",
+  "@description": {
+    "description": "Description field label"
+  },
+  "date": "Date",
+  "@date": {
+    "description": "Date field label"
+  },
+  "status": "Status",
+  "@status": {
+    "description": "Status field label"
+  },
+  "createdAt": "Created at",
+  "@createdAt": {
+    "description": "Created at field label"
+  },
+  "updatedAt": "Updated at",
+  "@updatedAt": {
+    "description": "Updated at field label"
+  },
+  "actions": "Actions",
+  "@actions": {
+    "description": "Actions column header"
+  },
+  "noDataAvailable": "No data available",
+  "@noDataAvailable": {
+    "description": "No data available message"
+  },
+  "requiredField": "This field is required",
+  "@requiredField": {
+    "description": "Required field validation message"
+  },
+  "invalidInput": "Invalid input",
+  "@invalidInput": {
+    "description": "Invalid input validation message"
+  },
+  "connectionError": "Connection error. Please check your internet.",
+  "@connectionError": {
+    "description": "Connection error message"
+  },
+  "unknownError": "An unknown error occurred",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting label"
+  },
+  "theme": "Theme",
+  "@theme": {
+    "description": "Theme setting label"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode setting label"
+  },
+  "lightMode": "Light Mode",
+  "@lightMode": {
+    "description": "Light mode setting label"
+  },
+  "systemDefault": "System Default",
+  "@systemDefault": {
+    "description": "System default theme option"
+  },
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications setting label"
+  },
+  "about": "About",
+  "@about": {
+    "description": "About page title"
+  },
+  "version": "Version",
+  "@version": {
+    "description": "Version label"
+  },
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy link label"
+  },
+  "termsOfService": "Terms of Service",
+  "@termsOfService": {
+    "description": "Terms of service link label"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button label"
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login button label"
+  },
+  "register": "Register",
+  "@register": {
+    "description": "Register button label"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password link label"
+  },
+  "rememberMe": "Remember Me",
+  "@rememberMe": {
+    "description": "Remember me checkbox label"
+  },
+  "dontHaveAccount": "Don't have an account?",
+  "@dontHaveAccount": {
+    "description": "Don't have account message"
+  },
+  "alreadyHaveAccount": "Already have an account?",
+  "@alreadyHaveAccount": {
+    "description": "Already have account message"
+  },
+  "structuralAnalysis": "Structural Analysis",
+  "@structuralAnalysis": {
+    "description": "Structural analysis module title"
+  },
+  "beamDesign": "Beam Design",
+  "@beamDesign": {
+    "description": "Beam design module title"
+  },
+  "columnDesign": "Column Design",
+  "@columnDesign": {
+    "description": "Column design module title"
+  },
+  "slabDesign": "Slab Design",
+  "@slabDesign": {
+    "description": "Slab design module title"
+  },
+  "foundationDesign": "Foundation Design",
+  "@foundationDesign": {
+    "description": "Foundation design module title"
+  },
+  "shearDesign": "Shear Design",
+  "@shearDesign": {
+    "description": "Shear design module title"
+  },
+  "flexuralDesign": "Flexural Design",
+  "@flexuralDesign": {
+    "description": "Flexural design module title"
+  },
+  "designResults": "Design Results",
+  "@designResults": {
+    "description": "Design results section title"
+  },
+  "reinforcementDetails": "Reinforcement Details",
+  "@reinforcementDetails": {
+    "description": "Reinforcement details section title"
+  },
+  "drawingTitle": "Drawing Title",
+  "@drawingTitle": {
+    "description": "Drawing title field label"
+  },
+  "scale": "Scale",
+  "@scale": {
+    "description": "Scale field label"
+  },
+  "units": "Units",
+  "@units": {
+    "description": "Units field label"
+  },
+  "length": "Length",
+  "@length": {
+    "description": "Length field label"
+  },
+  "width": "Width",
+  "@width": {
+    "description": "Width field label"
+  },
+  "height": "Height",
+  "@height": {
+    "description": "Height field label"
+  },
+  "depth": "Depth",
+  "@depth": {
+    "description": "Depth field label"
+  },
+  "thickness": "Thickness",
+  "@thickness": {
+    "description": "Thickness field label"
+  },
+  "area": "Area",
+  "@area": {
+    "description": "Area field label"
+  },
+  "volume": "Volume",
+  "@volume": {
+    "description": "Volume field label"
+  },
+  "weight": "Weight",
+  "@weight": {
+    "description": "Weight field label"
+  },
+  "load": "Load",
+  "@load": {
+    "description": "Load field label"
+  },
+  "moment": "Moment",
+  "@moment": {
+    "description": "Moment field label"
+  },
+  "stress": "Stress",
+  "@stress": {
+    "description": "Stress field label"
+  },
+  "strain": "Strain",
+  "@strain": {
+    "description": "Strain field label"
+  },
+  "deflection": "Deflection",
+  "@deflection": {
+    "description": "Deflection field label"
+  },
+  "angle": "Angle",
+  "@angle": {
+    "description": "Angle field label"
+  },
+  "diameter": "Diameter",
+  "@diameter": {
+    "description": "Diameter field label"
+  },
+  "radius": "Radius",
+  "@radius": {
+    "description": "Radius field label"
+  },
+  "perimeter": "Perimeter",
+  "@perimeter": {
+    "description": "Perimeter field label"
+  },
+  "meter": "Meter",
+  "@meter": {
+    "description": "Meter unit"
+  },
+  "centimeter": "Centimeter",
+  "@centimeter": {
+    "description": "Centimeter unit"
+  },
+  "millimeter": "Millimeter",
+  "@millimeter": {
+    "description": "Millimeter unit"
+  },
+  "kilometer": "Kilometer",
+  "@kilometer": {
+    "description": "Kilometer unit"
+  },
+  "foot": "Foot",
+  "@foot": {
+    "description": "Foot unit"
+  },
+  "inch": "Inch",
+  "@inch": {
+    "description": "Inch unit"
+  },
+  "kilogram": "Kilogram",
+  "@kilogram": {
+    "description": "Kilogram unit"
+  },
+  "newton": "Newton",
+  "@newton": {
+    "description": "Newton unit"
+  },
+  "kilonewton": "Kilonewton",
+  "@kilonewton": {
+    "description": "Kilonewton unit"
+  },
+  "pascal": "Pascal",
+  "@pascal": {
+    "description": "Pascal unit"
+  },
+  "megapascal": "Megapascal",
+  "@megapascal": {
+    "description": "Megapascal unit"
+  },
+  "projects": "Projects",
+  "@projects": {
+    "description": "Projects section title"
+  },
+  "newProject": "New Project",
+  "@newProject": {
+    "description": "New project button label"
+  },
+  "projectDetails": "Project Details",
+  "@projectDetails": {
+    "description": "Project details section title"
+  },
+  "projectSettings": "Project Settings",
+  "@projectSettings": {
+    "description": "Project settings section title"
+  },
+  "members": "Members",
+  "@members": {
+    "description": "Members section title"
+  },
+  "reports": "Reports",
+  "@reports": {
+    "description": "Reports section title"
+  },
+  "generateReport": "Generate Report",
+  "@generateReport": {
+    "description": "Generate report button label"
+  },
+  "print": "Print",
+  "@print": {
+    "description": "Print button label"
+  },
+  "pdf": "PDF",
+  "@pdf": {
+    "description": "PDF format label"
+  },
+  "excel": "Excel",
+  "@excel": {
+    "description": "Excel format label"
+  },
+  "csv": "CSV",
+  "@csv": {
+    "description": "CSV format label"
+  }
+}
